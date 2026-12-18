@@ -4,68 +4,398 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#090b12">
-<title>Guia de Download | GTA 6</title>
+<title>VODKA MODIFICADO | By XerifeDev</title>
+
 <style>
-:root{--bg:#090b12;--panel:#111522;--panel2:#171d2d;--line:#252d40;--text:#f4f6fb;--muted:#9aa5ba;--red:#ff3b55;--orange:#ff784f;--green:#6ee7a8}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#321624 0,transparent 36%),radial-gradient(ellipse at 0% 35%,#14233b 0,transparent 35%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial;line-height:1.6}
-a{color:inherit}.wrap{width:min(1080px,calc(100% - 36px));margin:auto}.nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0}.brand{font-weight:900;letter-spacing:.08em}.brand span{color:var(--red)}.pill{border:1px solid var(--line);border-radius:999px;padding:7px 13px;color:var(--muted);font-size:12px}
-.hero{padding:76px 0 54px;display:grid;grid-template-columns:1.15fr .85fr;gap:38px;align-items:center}.eyebrow{color:#ff8c79;text-transform:uppercase;letter-spacing:.18em;font-size:12px;font-weight:800}.hero h1{font-size:clamp(42px,7vw,76px);line-height:.99;letter-spacing:-.055em;margin:15px 0 20px}.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--red),#ffad68);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:var(--muted);max-width:590px;font-size:17px}.hero-art{min-height:300px;border:1px solid #493044;border-radius:28px;background:linear-gradient(145deg,rgba(255,59,85,.18),rgba(35,50,85,.28)),linear-gradient(135deg,#1b2030,#0c101b);display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:0 24px 80px #0008}.hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid #ffffff16;border-radius:50%;width:330px;height:330px}.hero-art:after{width:230px;height:230px}.art-title{z-index:1;text-align:center}.art-title strong{display:block;font-size:64px;line-height:1;font-weight:950;letter-spacing:-.08em;text-shadow:0 8px 30px #000}.art-title small{color:#ffb4a8;letter-spacing:.35em;font-weight:800}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:8px 0 58px}.stat{background:#111522cc;border:1px solid var(--line);border-radius:16px;padding:17px}.stat b{display:block;font-size:21px}.stat span{color:var(--muted);font-size:12px}
-.section-head{margin:48px 0 20px}.section-head h2{font-size:29px;letter-spacing:-.03em;margin:0}.section-head p{margin:5px 0;color:var(--muted)}
-.steps{display:grid;gap:15px}.step{display:grid;grid-template-columns:58px 1fr;gap:18px;padding:24px;background:linear-gradient(135deg,#141a29,#101521);border:1px solid var(--line);border-radius:20px}.num{width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,var(--red),var(--orange));display:grid;place-items:center;font-weight:900;font-size:18px;box-shadow:0 8px 25px #ff3b5533}.step h3{margin:0 0 7px;font-size:19px}.step p{margin:5px 0;color:var(--muted)}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:15px}.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border:1px solid var(--line);background:#20283a;color:white;padding:10px 15px;border-radius:11px;font-weight:750;font-size:13px;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px);border-color:#65718b}.btn.primary{background:linear-gradient(100deg,#ff405b,#ff784f);border:0;color:white}.url{margin-top:12px;padding:13px 14px;background:#090d16;border:1px solid #29334a;border-radius:12px;color:#b9c6dc;font-size:12px;overflow-wrap:anywhere}
-.notice{margin:30px 0;padding:19px 20px;border:1px solid #70532c;background:#2b2115aa;border-radius:16px;color:#e9d4ad}.notice strong{color:#ffd58b}.checklist{list-style:none;padding:0;margin:12px 0 0}.checklist li{padding:5px 0;color:#c1cadd}.checklist li:before{content:"✓";color:var(--green);font-weight:900;margin-right:10px}
-footer{border-top:1px solid var(--line);margin-top:65px;padding:28px 0 42px;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:45px}.hero-art{min-height:220px}.stats{grid-template-columns:1fr}.step{grid-template-columns:44px 1fr;padding:18px;gap:12px}.num{width:40px;height:40px}.nav{padding:17px 0}}
+:root {
+    --bg: #090b12;
+    --panel: #111522;
+    --line: #252d40;
+    --text: #f4f6fb;
+    --muted: #9aa5ba;
+    --red: #ff3b55;
+    --orange: #ff784f;
+    --green: #6ee7a8;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background:
+        radial-gradient(ellipse at 80% 0%, #321624, transparent 40%),
+        radial-gradient(ellipse at 0% 35%, #14233b, transparent 40%),
+        var(--bg);
+    color: var(--text);
+    font-family: Inter, system-ui, Arial, sans-serif;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+.wrap {
+    width: min(1000px, calc(100% - 36px));
+    margin: auto;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 0;
+}
+
+.brand {
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.brand span {
+    color: var(--red);
+}
+
+.badge {
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 7px 15px;
+    color: var(--green);
+    font-size: 12px;
+}
+
+.hero {
+    text-align: center;
+    padding: 85px 0 60px;
+}
+
+.eyebrow {
+    color: var(--orange);
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+h1 {
+    font-size: clamp(40px, 8vw, 85px);
+    line-height: 1;
+    letter-spacing: -4px;
+    margin: 20px 0;
+}
+
+h1 span {
+    background: linear-gradient(90deg, var(--red), var(--orange));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.author {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--muted);
+    letter-spacing: 4px;
+}
+
+.description {
+    max-width: 650px;
+    margin: 25px auto;
+    color: var(--muted);
+    font-size: 17px;
+}
+
+.download {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 19px 35px;
+    background: linear-gradient(100deg, var(--red), var(--orange));
+    color: white;
+    text-decoration: none;
+    border-radius: 14px;
+    font-weight: 900;
+    font-size: 16px;
+    box-shadow: 0 10px 40px #ff3b5533;
+    transition: .25s;
+}
+
+.download:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 50px #ff3b5566;
+}
+
+.file-info {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 50px;
+}
+
+.card {
+    padding: 24px;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    background: linear-gradient(135deg, #171d2d, #101521);
+    transition: .2s;
+}
+
+.card:hover {
+    border-color: var(--red);
+    transform: translateY(-3px);
+}
+
+.card h3 {
+    margin: 0 0 8px;
+    font-size: 18px;
+}
+
+.card p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.icon {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.section-title {
+    font-size: 29px;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: var(--muted);
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.step {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 22px;
+    margin-bottom: 12px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+}
+
+.num {
+    flex-shrink: 0;
+    width: 45px;
+    height: 45px;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(135deg, var(--red), var(--orange));
+    border-radius: 12px;
+    font-weight: 900;
+}
+
+.step h3 {
+    margin: 0;
+}
+
+.step p {
+    color: var(--muted);
+    margin: 5px 0 0;
+}
+
+.notice {
+    margin: 30px 0;
+    padding: 20px;
+    background: #2b211580;
+    border: 1px solid #70532c;
+    border-radius: 15px;
+    color: #e9d4ad;
+    font-size: 14px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 60px;
+    padding: 30px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 12px;
+}
+
+footer strong {
+    color: var(--red);
+}
+
+@media(max-width: 760px) {
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 50px 0;
+    }
+
+    h1 {
+        letter-spacing: -2px;
+    }
+
+    .download {
+        width: 100%;
+    }
+}
 </style>
 </head>
-<body>
-<div class="wrap">
-  <nav class="nav"><div class="brand">XERIFE<span>GUIDES</span></div><div class="pill">GUIA • PASSO A PASSO</div></nav>
-  <header class="hero">
-    <div>
-      <div class="eyebrow">Tutorial de instalação</div>
-      <h1>GUIA DE<br><em>DOWNLOAD</em></h1>
-      <p>Veja as etapas indicadas para usar o Free Download Manager e, depois, preparar shaders com o VODKA.</p>
-      <a class="btn primary" href="#tutorial">VER TUTORIAL ↓</a>
-    </div>
-    <div class="hero-art"><div class="art-title"><strong>GTA VI</strong><small>DOWNLOAD GUIDE</small></div></div>
-  </header>
-  <div class="stats">
-    <div class="stat"><b>FDM</b><span>Gerenciador de downloads</span></div>
-    <div class="stat"><b>VODKA</b><span>Preparação de shaders</span></div>
-    <div class="stat"><b>Passo a passo</b><span>Instruções em português</span></div>
-  </div>
 
-  <section id="tutorial">
-    <div class="section-head"><h2>Como fazer</h2><p>Siga as etapas abaixo na ordem.</p></div>
-    <div class="steps">
-      <article class="step">
-        <div class="num">01</div><div><h3>Baixe o Free Download Manager</h3><p>Acesse o site oficial, baixe e instale o programa. Depois, abra o Free Download Manager.</p><div class="actions"><a class="btn primary" target="_blank" rel="noopener" href="https://www.freedownloadmanager.org/pt/">ABRIR SITE DO FDM ↗</a></div></div>
-      </article>
-      <article class="step">
-        <div class="num">02</div><div><h3>Copie o link fornecido</h3><p>Use o botão para copiar o endereço abaixo e cole-o no gerenciador somente se você tiver verificado a origem do arquivo.</p><div class="url" id="downloadUrl">https://ts.buzzheavier.com/d/zkiyusbhgaa3?v=kcPIeprq1qet-H1jESAy2NwsdrHM40b8fznqDby0CETw1MhQuXvSd3UJ1RDv9Coz7uKfqF6XSAwGlNKiRQaDjV0NIEs8RMGb4NK2fgTfwiscSGcutvxBjF0-O2vbBvDqrwv6WXF5U7eANXWWJJF8HoU1x4DwLMrdMsc3ctyRMTttw-rwfs1yUDjurnVM6rAdJwZWN_NvnZPuQX0npje_cjp0gk5-0SSgsgcB0Q</div><div class="actions"><button class="btn" onclick="copyText('downloadUrl',this)">COPIAR LINK</button></div></div>
-      </article>
-      <article class="step">
-        <div class="num">03</div><div><h3>Adicione o download</h3><p>No FDM, clique em <b>+ Adicionar download</b>, cole o link, escolha a pasta de destino e confirme. Aguarde o download terminar.</p></div>
-      </article>
-      <article class="step">
-        <div class="num">04</div><div><h3>Ajuste a velocidade no FDM</h3><p>Se quiser priorizar esse download, selecione o modo <b>ALTO</b> no controle de velocidade do programa. A velocidade real depende da sua conexão e do servidor; não existe garantia de ficar 10× mais rápido.</p></div>
-      </article>
-      <article class="step">
-        <div class="num">05</div><div><h3>Baixe o VODKA</h3><p>O link abaixo é o pacote ZIP para Windows indicado neste tutorial. Baixe-o e extraia o conteúdo em uma pasta.</p><div class="actions"><a class="btn primary" target="_blank" rel="noopener" href="https://github.com/skuza-oss/vodka/releases/download/v0.7.5/vodka-win64.zip">BAIXAR VODKA ↗</a></div></div>
-      </article>
-      <article class="step">
-        <div class="num">06</div><div><h3>Selecione o jogo e prepare os shaders</h3><p>Abra o launcher do VODKA, vá até a aba <b>Jogar (Play)</b>, selecione a pasta do jogo e clique em <b>Preparar (Prepare)</b>. Aguarde o processo terminar.</p><p>Use apenas com arquivos de jogo legítimos e compatíveis. A preparação de shaders não garante aumento de FPS; ela pode ajudar a reduzir travamentos de compilação quando suportada.</p></div>
-      </article>
+<body>
+
+<div class="wrap">
+
+    <nav>
+        <div class="brand">XERIFE<span>DEV</span></div>
+        <div class="badge">● PERFORMANCE V11</div>
+    </nav>
+
+    <header class="hero">
+
+        <div class="eyebrow">
+            Performance Edition
+        </div>
+
+        <h1>
+            VODKA<br>
+            <span>MODIFICADO</span>
+        </h1>
+
+        <div class="author">
+            BY XERIFEDEV
+        </div>
+
+        <p class="description">
+            Versão modificada do VODKA com otimizações experimentais
+            voltadas ao desempenho, processamento gráfico e estabilidade.
+        </p>
+
+        <a class="download"
+           href="vodka%20modificado.zip"
+           download="VODKA_V11_By_XerifeDev.zip">
+
+            ↓ BAIXAR VODKA MODIFICADO
+
+        </a>
+
+        <div class="file-info">
+            Windows 64 bits • Arquivo ZIP • Performance V11
+        </div>
+
+    </header>
+
+    <section class="features">
+
+        <div class="card">
+            <div class="icon">⚡</div>
+            <h3>Performance</h3>
+            <p>
+                Otimizações voltadas à redução da sobrecarga
+                no processamento de comandos.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🚀</div>
+            <h3>CPU e Threads</h3>
+            <p>
+                Melhorias experimentais no processamento
+                e distribuição de tarefas.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🎮</div>
+            <h3>Estabilidade</h3>
+            <p>
+                Ajustes voltados ao desempenho gráfico
+                e à consistência dos quadros.
+            </p>
+        </div>
+
+    </section>
+
+    <section>
+
+        <h2 class="section-title">Como instalar</h2>
+
+        <p class="subtitle">
+            Instalação simples e rápida.
+        </p>
+
+        <div class="step">
+            <div class="num">01</div>
+            <div>
+                <h3>Baixe o VODKA modificado</h3>
+                <p>
+                    Clique no botão de download e aguarde
+                    o arquivo ZIP terminar de baixar.
+                </p>
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="num">02</div>
+            <div>
+                <h3>Extraia na pasta do VODKA</h3>
+                <p>
+                    Extraia todos os arquivos do ZIP diretamente
+                    na pasta do seu VODKA original.
+                    Faça um backup antes de substituir os arquivos.
+                </p>
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="num">03</div>
+            <div>
+                <h3>Abra o launcher</h3>
+                <p>
+                    Execute o vodka-launcher.exe atualizado.
+                </p>
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="num">04</div>
+            <div>
+                <h3>Prepare e jogue!</h3>
+                <p>
+                    Selecione a pasta do jogo, clique em Preparar,
+                    aguarde a conclusão e clique em Jogar.
+                </p>
+            </div>
+        </div>
+
+    </section>
+
+    <div class="notice">
+        <strong>IMPORTANTE:</strong>
+        Utilize uma versão original compatível do VODKA.
+        As otimizações são experimentais e os resultados podem variar
+        conforme o hardware e as configurações do computador.
+        Mantenha seu antivírus ativado.
     </div>
-  </section>
-  <section>
-    <div class="section-head"><h2>Checklist final</h2><p>Antes de abrir qualquer arquivo:</p></div>
-    <ul class="checklist"><li>Verifique a origem e a integridade do download.</li><li>Mantenha o Windows Defender ou outro antivírus ativado.</li><li>Não execute arquivos suspeitos ou com extensões inesperadas.</li><li>Use o VODKA somente com jogos compatíveis.</li></ul>
-  </section>
-  <footer><span>GUIA INFORMATIVO • XERIFE GUIDES</span><span>Links externos podem mudar. Use com responsabilidade.</span></footer>
+
+    <footer>
+        VODKA MODIFICADO • PERFORMANCE V11
+        <br>
+        Modificações por <strong>XerifeDev</strong>
+        <br>
+        Projeto não oficial. Créditos aos desenvolvedores originais.
+    </footer>
+
 </div>
-<script>
-function copyText(id,button){const t=document.getElementById(id).innerText;navigator.clipboard.writeText(t).then(()=>{const old=button.innerText;button.innerText='LINK COPIADO ✓';setTimeout(()=>button.innerText=old,1800)}).catch(()=>{button.innerText='COPIE MANUALMENTE'})}
-</script>
-</body></html>
+
+</body>
+</html>
