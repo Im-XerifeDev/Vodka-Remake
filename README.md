@@ -1,69 +1,123 @@
+# 🚀 VODKA 0.8.1 REMAKE V14 — By XerifeDev
 
-# 🚀 VODKA PERFORMANCE V11 — By XerifeDev
-
-![Versão](https://img.shields.io/badge/Versão-V11-red)
-![Base](https://img.shields.io/badge/VODKA-0.7.7-orange)
+![Versão](https://img.shields.io/badge/Versão-V14-red)
+![Base](https://img.shields.io/badge/VODKA-0.8.1-orange)
 ![Plataforma](https://img.shields.io/badge/Windows-x64-blue)
 ![Status](https://img.shields.io/badge/Status-Experimental-yellow)
+![Projeto](https://img.shields.io/badge/Projeto-Remake-purple)
 
 ## 📌 Sobre o projeto
 
-Versão modificada do VODKA 0.7.7 por **XerifeDev**, com alterações experimentais voltadas ao desempenho gráfico, estabilidade e redução de gargalos.
+O **VODKA REMAKE V14** é uma versão modificada do VODKA 0.8.1 por **XerifeDev**, com otimizações experimentais voltadas ao desempenho gráfico, gerenciamento de memória, estabilidade e redução de gargalos.
 
-## ⚡ Otimizações
-
-- Otimização do processamento de comandos gráficos.
-- Ajustes no processamento de CPU e GPU.
-- Agrupamento de Draw Calls.
-- Melhorias no gerenciamento de threads.
-- Ajustes de sincronização.
-- Compactação de texturas em segundo plano.
-- Perfil Ultra Desempenho.
-- Botão exclusivo Otimizar FPS.
-- Launcher personalizado By XerifeDev.
+O projeto reúne as otimizações desenvolvidas nas versões anteriores do VODKA Performance, migradas para a nova base 0.8.1, preservando os recursos originais e adicionando novas opções de desempenho.
 
 ---
 
-## 📥 Downloads
+## 🆕 Novidades da V14
 
-### 1️⃣ VODKA 0.7.7 — Versão base
+- Migração para a base VODKA 0.8.1.
+- Integração das otimizações das versões anteriores.
+- Novo sistema de otimização de VRAM.
+- Modos de desempenho Remake.
+- Melhorias no gerenciamento de memória gráfica.
+- Otimizações integradas diretamente ao Core.
+- Categoria exclusiva Remake nas configurações avançadas.
+- Interface atualizada.
+- Correções de compatibilidade e migração.
+- Preservação dos créditos originais ao Skuza.
 
-[⬇️ BAIXAR VODKA 0.7.7](https://github.com/Im-XerifeDev/vodka-guia/raw/main/vodka-0.7.7.zip)
+---
 
-### 2️⃣ VODKA MODIFICADO V11
+## ⚡ Otimizações de desempenho
 
-[⬇️ BAIXAR VODKA MODIFICADO](https://github.com/Im-XerifeDev/vodka-guia/raw/main/vodka%20modificado.zip)
+### 🖥️ CPU Optimization
+
+- Otimização do processamento de comandos gráficos.
+- Redução de gargalos de processamento.
+- Agrupamento de Draw Calls.
+- Melhorias no gerenciamento de threads.
+- Ajustes de sincronização entre CPU e GPU.
+- Otimização do fluxo de comandos de renderização.
+- Processamento de listas diferidas (Defer Lists).
+
+### 🎮 GPU Optimization
+
+- Otimizações no processamento gráfico.
+- Melhorias no gerenciamento de pipelines.
+- Ajustes no envio de comandos gráficos.
+- Redução experimental de operações redundantes.
+- Ajustes voltados à estabilidade do frametime.
+- Melhorias na eficiência da renderização.
+
+### 💾 VRAM Optimization
+
+- Gerenciamento experimental de memória gráfica.
+- Otimizações no gerenciamento de heaps.
+- Ajustes no gerenciamento de mipmaps.
+- Gerenciamento otimizado de texturas.
+- Compactação de texturas em segundo plano.
+- Redução experimental da pressão sobre a VRAM.
+- Modos configuráveis de otimização de memória.
+
+### ⚙️ Pipeline & Shader Optimization
+
+- Otimizações no gerenciamento de pipelines gráficos.
+- Ajustes na compilação de shaders.
+- Melhorias no processamento de comandos.
+- Redução experimental de gargalos durante a renderização.
+- Ajustes voltados à redução de engasgos e microtravamentos.
+
+### 🖌️ Launcher Remake
+
+- Launcher atualizado para a base 0.8.1.
+- Categoria exclusiva de otimizações Remake.
+- Modos de desempenho configuráveis.
+- Salvamento das preferências de otimização.
+- Compatibilidade com perfis de configuração.
+- Restauração das configurações padrão.
+- Identidade visual Remake.
+- Preservação dos créditos originais.
+
+---
+
+## 📥 Download
+
+### 🚀 VODKA 0.8.1 REMAKE V14 — COMPLETO
+
+[⬇️ BAIXAR VODKA REMAKE V14](INSERIR_LINK_DO_DOWNLOAD)
+
+O pacote inclui o launcher, Core modificado e componentes necessários da distribuição.
+
+**Não é necessário compilar o projeto ou instalar ferramentas de desenvolvimento.**
 
 ---
 
 ## 📦 Como instalar
 
-1. Baixe o VODKA 0.7.7.
-2. Extraia todos os arquivos em uma pasta.
-3. Baixe o VODKA MODIFICADO V11.
-4. Feche o launcher e faça um backup da pasta original.
-5. Extraia os arquivos modificados dentro da pasta do VODKA 0.7.7.
-6. Confirme a substituição dos arquivos.
-7. Execute o `vodka-launcher.exe`.
+1. Baixe o VODKA 0.8.1 REMAKE V14.
+2. Extraia todos os arquivos em uma nova pasta.
+3. Execute o `vodka-launcher.exe`.
+4. Selecione a pasta do jogo compatível.
+5. Configure as opções gráficas e otimizações Remake.
+6. Prepare os shaders.
+7. Clique em **Jogar**.
 
-Não misture arquivos de versões diferentes.
+> ⚠️ Não misture arquivos de versões anteriores com o Remake V14. Caso já possua outra versão, faça um backup antes de realizar qualquer alteração.
 
 ---
 
 ## 🎮 Como configurar
 
-### 1. Perfil de desempenho
+### 1️⃣ Otimizações Remake
 
-Na aba **Jogar**, escolha uma das opções:
+Acesse **Configurações > Avançado > Remake**.
 
-- **Otimizar FPS**
-- **Perfil Ultra Desempenho**
+Configure os modos de otimização disponíveis de acordo com seu hardware.
 
-![Perfil de desempenho](otimizacao1.png)
+Recomenda-se testar diferentes configurações para encontrar o melhor equilíbrio entre desempenho, qualidade gráfica e estabilidade.
 
-### 2. Configurações avançadas
-
-Acesse **Configurações > Avançado**.
+### 2️⃣ Configurações avançadas
 
 Configurações sugeridas para teste:
 
@@ -75,58 +129,135 @@ Configurações sugeridas para teste:
 | Compilação de pipelines sob demanda | Desativado |
 | Detalhes de falhas da GPU | Desativado |
 | Threads de renderização | Auto |
+| Otimizações Remake | Conforme o hardware |
+| Otimização de VRAM | Conforme o hardware |
 
-![Configurações avançadas](otimizacao2.png)
+Caso encontre instabilidade, retorne as opções experimentais aos valores padrão.
 
-Caso encontre instabilidade, retorne as opções experimentais ao padrão.
+---
+
+## 🎯 Objetivos do Remake V14
+
+- 🚀 Melhorar o desempenho gráfico.
+- ⚡ Reduzir gargalos de CPU e GPU.
+- 💾 Melhorar o gerenciamento de VRAM.
+- 📉 Reduzir possíveis quedas bruscas de FPS.
+- 🎮 Melhorar a fluidez durante o jogo.
+- 🔥 Reduzir possíveis engasgos e microtravamentos.
+- 📊 Melhorar a estabilidade do frametime.
+- 🛡️ Preservar a compatibilidade com os recursos originais.
+- ⚙️ Melhorar a eficiência do processamento gráfico.
 
 ---
 
 ## 🕹️ Preparar e jogar
 
-1. Abra o launcher atualizado.
+1. Abra o launcher Remake.
 2. Selecione a pasta do jogo compatível.
-3. Configure o perfil de desempenho.
-4. Clique em **Preparar**.
-5. Aguarde a conclusão.
-6. Clique em **Jogar**.
+3. Configure o perfil gráfico.
+4. Configure as otimizações Remake.
+5. Clique em **Preparar**.
+6. Aguarde a conclusão da preparação de shaders.
+7. Clique em **Jogar**.
+
+---
+
+## 📊 Compatibilidade
+
+| Recurso | Suporte |
+|---|---|
+| Windows x64 | ✅ |
+| NVIDIA GeForce | Conforme hardware compatível |
+| AMD Radeon | Conforme hardware compatível |
+| Intel Arc | Experimental |
+| DirectX 12 | Conforme requisitos originais |
+| NVIDIA DLSS | Conforme GPU compatível |
+| AMD FSR | Conforme GPU compatível |
+| Intel XeSS | Conforme GPU compatível |
+| Frame Generation | Conforme GPU compatível |
+| Ray Reconstruction | Conforme GPU compatível |
+| CPU Optimization | Experimental |
+| GPU Optimization | Experimental |
+| VRAM Optimization | Experimental |
+| Pipeline Optimization | Experimental |
+| Shader Optimization | Experimental |
+
+---
+
+## 📈 Ganhos de desempenho
+
+O VODKA REMAKE V14 foi desenvolvido com foco em desempenho, estabilidade e eficiência no gerenciamento de recursos.
+
+Os resultados podem variar de acordo com:
+
+- Processador.
+- Placa de vídeo.
+- Quantidade de VRAM.
+- Memória RAM.
+- Resolução utilizada.
+- Configurações gráficas.
+- Versão dos drivers.
+- Modos de otimização selecionados.
+
+Não existe uma porcentagem fixa ou garantia de ganho de FPS.
 
 ---
 
 ## 🌐 Tutorial completo
 
-Acesse o site oficial deste guia:
+Acesse o site oficial do guia desenvolvido por XerifeDev:
 
-[ABRIR GUIA DE INSTALAÇÃO](https://im-xerifedev.github.io/vodka-guia/)
+[🌐 ABRIR GUIA DE INSTALAÇÃO](https://im-xerifedev.github.io/vodka-guia/)
 
 ---
 
 ## ⚠️ Avisos importantes
 
 - As otimizações são experimentais.
-- O ganho de FPS depende do hardware.
-- Não existe garantia de aumento de desempenho.
-- Faça backup antes de substituir os arquivos.
+- O ganho de desempenho depende do hardware.
+- Não existe garantia de aumento de FPS.
+- Faça backup dos seus arquivos e saves.
+- Não misture arquivos de versões diferentes.
 - Utilize apenas arquivos de jogos legítimos e compatíveis.
 - Mantenha seu antivírus ativado.
+- Mantenha os drivers atualizados.
+- Caso encontre instabilidade, desative as otimizações experimentais.
+- Atualizações oficiais do VODKA podem substituir os componentes modificados do Remake.
 
 ---
 
 ## 👨‍💻 Créditos
 
-**Modificações e otimizações:** XerifeDev
+**Modificações, otimizações e desenvolvimento do Remake:** XerifeDev
 
-**Projeto original:** Skuza
+**Projeto original VODKA:** Skuza
+
+[GitHub do XerifeDev](https://github.com/Im-XerifeDev)
 
 [Repositório original do VODKA](https://github.com/skuza-oss/vodka)
 
-Este é um projeto não oficial baseado no VODKA 0.7.7.
-A licença original e suas obrigações de redistribuição devem ser respeitadas.
+---
+
+## 📜 Licença
+
+Este é um projeto não oficial baseado no VODKA 0.8.1.
+
+Todos os créditos referentes ao desenvolvimento original pertencem aos seus respectivos autores.
+
+A licença original, os avisos de copyright e as obrigações de redistribuição devem ser respeitados.
+
+O VODKA REMAKE não possui vínculo oficial com o desenvolvedor original do VODKA.
 
 ---
 
 <p align="center">
-  <strong>VODKA PERFORMANCE V11</strong>
+  <strong>🚀 VODKA 0.8.1 REMAKE V14</strong>
+  <br><br>
+  <strong>PERFORMANCE • OPTIMIZATION • STABILITY</strong>
+  <br><br>
+  CPU • GPU • VRAM • PIPELINE • SHADERS
+  <br><br>
+  <strong>By XerifeDev © 2026</strong>
   <br>
-  By XerifeDev © 2026
+  Based on VODKA by Skuza
 </p>
