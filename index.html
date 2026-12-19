@@ -4,7 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#090b12">
-<title>VODKA MODIFICADO | By XerifeDev</title>
+
+<title>VODKA PERFORMANCE V11 | By XerifeDev</title>
 
 <style>
 :root {
@@ -22,6 +23,10 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     margin: 0;
     background:
@@ -31,22 +36,22 @@ body {
     color: var(--text);
     font-family: Inter, system-ui, Arial, sans-serif;
     line-height: 1.6;
-    min-height: 100vh;
 }
 
 .wrap {
-    width: min(1000px, calc(100% - 36px));
+    width: min(1050px, calc(100% - 36px));
     margin: auto;
 }
 
 nav {
     display: flex;
-    align-items: center;
     justify-content: space-between;
+    align-items: center;
     padding: 25px 0;
 }
 
 .brand {
+    font-size: 20px;
     font-weight: 900;
     letter-spacing: 2px;
 }
@@ -56,28 +61,29 @@ nav {
 }
 
 .badge {
-    border: 1px solid var(--line);
+    border: 1px solid #28533d;
+    background: #12251c;
     border-radius: 999px;
-    padding: 7px 15px;
+    padding: 8px 15px;
     color: var(--green);
     font-size: 12px;
+    font-weight: 800;
 }
 
 .hero {
     text-align: center;
-    padding: 85px 0 60px;
+    padding: 75px 0 55px;
 }
 
 .eyebrow {
     color: var(--orange);
-    text-transform: uppercase;
     letter-spacing: 5px;
     font-size: 12px;
     font-weight: 800;
 }
 
 h1 {
-    font-size: clamp(40px, 8vw, 85px);
+    font-size: clamp(42px, 8vw, 85px);
     line-height: 1;
     letter-spacing: -4px;
     margin: 20px 0;
@@ -91,10 +97,10 @@ h1 span {
 }
 
 .author {
-    font-size: 20px;
-    font-weight: 700;
     color: var(--muted);
-    letter-spacing: 4px;
+    font-size: 19px;
+    letter-spacing: 5px;
+    font-weight: 800;
 }
 
 .description {
@@ -104,37 +110,31 @@ h1 span {
     font-size: 17px;
 }
 
-.download {
+.btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    padding: 19px 35px;
+    padding: 15px 24px;
     background: linear-gradient(100deg, var(--red), var(--orange));
     color: white;
     text-decoration: none;
-    border-radius: 14px;
+    border-radius: 12px;
+    font-size: 14px;
     font-weight: 900;
-    font-size: 16px;
-    box-shadow: 0 10px 40px #ff3b5533;
+    box-shadow: 0 8px 30px #ff3b5533;
     transition: .25s;
 }
 
-.download:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 15px 50px #ff3b5566;
-}
-
-.file-info {
-    color: var(--muted);
-    font-size: 12px;
-    margin-top: 15px;
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 40px #ff3b5566;
 }
 
 .features {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 15px;
-    margin-bottom: 50px;
+    margin-bottom: 55px;
 }
 
 .card {
@@ -142,32 +142,24 @@ h1 span {
     border: 1px solid var(--line);
     border-radius: 18px;
     background: linear-gradient(135deg, #171d2d, #101521);
-    transition: .2s;
-}
-
-.card:hover {
-    border-color: var(--red);
-    transform: translateY(-3px);
 }
 
 .card h3 {
-    margin: 0 0 8px;
-    font-size: 18px;
+    margin: 8px 0;
 }
 
 .card p {
-    margin: 0;
     color: var(--muted);
     font-size: 14px;
+    margin: 0;
 }
 
 .icon {
-    font-size: 28px;
-    margin-bottom: 12px;
+    font-size: 30px;
 }
 
 .section-title {
-    font-size: 29px;
+    font-size: 30px;
     margin-bottom: 5px;
 }
 
@@ -178,53 +170,166 @@ h1 span {
 }
 
 .step {
-    display: flex;
-    align-items: center;
+    display: grid;
+    grid-template-columns: 50px 1fr;
     gap: 20px;
-    padding: 22px;
-    margin-bottom: 12px;
-    background: var(--panel);
+    padding: 26px;
+    margin-bottom: 16px;
+    background: linear-gradient(135deg, #171d2d, #101521);
     border: 1px solid var(--line);
-    border-radius: 16px;
+    border-radius: 20px;
 }
 
 .num {
-    flex-shrink: 0;
-    width: 45px;
-    height: 45px;
+    width: 46px;
+    height: 46px;
     display: grid;
     place-items: center;
     background: linear-gradient(135deg, var(--red), var(--orange));
-    border-radius: 12px;
+    border-radius: 13px;
     font-weight: 900;
+    font-size: 18px;
 }
 
 .step h3 {
-    margin: 0;
+    margin: 0 0 8px;
+    font-size: 20px;
 }
 
 .step p {
     color: var(--muted);
-    margin: 5px 0 0;
+    margin: 8px 0;
+}
+
+.step .btn {
+    margin-top: 15px;
+}
+
+.file-info {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+.highlight {
+    color: var(--green);
+    font-weight: 800;
+}
+
+.warning {
+    padding: 16px;
+    background: #302315;
+    border: 1px solid #70532c;
+    border-radius: 12px;
+    color: #ffd58b;
+    margin-top: 18px;
+    font-size: 14px;
+}
+
+.images {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.image-card {
+    background: #090d16;
+    border: 1px solid var(--line);
+    border-radius: 15px;
+    padding: 12px;
+    overflow: hidden;
+}
+
+.image-card img {
+    width: 100%;
+    display: block;
+    border-radius: 9px;
+    cursor: zoom-in;
+    transition: .2s;
+}
+
+.image-card img:hover {
+    opacity: .85;
+}
+
+.image-card h4 {
+    margin: 5px 0 12px;
+}
+
+.image-card small {
+    display: block;
+    color: var(--muted);
+    text-align: center;
+    margin-top: 10px;
+}
+
+.modal {
+    position: fixed;
+    inset: 0;
+    background: #000e;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    padding: 25px;
+    cursor: zoom-out;
+}
+
+.modal.active {
+    display: flex;
+}
+
+.modal img {
+    max-width: 95%;
+    max-height: 90vh;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.close {
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    color: white;
+    font-size: 40px;
+    cursor: pointer;
+}
+
+.checklist {
+    list-style: none;
+    padding: 0;
+}
+
+.checklist li {
+    color: var(--muted);
+    padding: 6px 0;
+}
+
+.checklist li::before {
+    content: "✓";
+    color: var(--green);
+    font-weight: 900;
+    margin-right: 10px;
 }
 
 .notice {
-    margin: 30px 0;
-    padding: 20px;
-    background: #2b211580;
+    padding: 22px;
     border: 1px solid #70532c;
-    border-radius: 15px;
+    background: #2b211580;
+    border-radius: 16px;
     color: #e9d4ad;
+    margin: 30px 0;
     font-size: 14px;
 }
 
 footer {
-    text-align: center;
-    margin-top: 60px;
-    padding: 30px;
     border-top: 1px solid var(--line);
+    margin-top: 60px;
+    padding: 35px 0;
+    text-align: center;
     color: var(--muted);
-    font-size: 12px;
+    font-size: 13px;
 }
 
 footer strong {
@@ -232,20 +337,32 @@ footer strong {
 }
 
 @media(max-width: 760px) {
-    .features {
+    .features, .images {
         grid-template-columns: 1fr;
     }
 
     .hero {
-        padding: 50px 0;
+        padding: 45px 0;
     }
 
     h1 {
         letter-spacing: -2px;
     }
 
-    .download {
+    .step {
+        grid-template-columns: 38px 1fr;
+        gap: 12px;
+        padding: 18px;
+    }
+
+    .num {
+        width: 36px;
+        height: 36px;
+    }
+
+    .btn {
         width: 100%;
+        text-align: center;
     }
 }
 </style>
@@ -262,35 +379,24 @@ footer strong {
 
     <header class="hero">
 
-        <div class="eyebrow">
-            Performance Edition
-        </div>
+        <div class="eyebrow">PERFORMANCE EDITION</div>
 
         <h1>
             VODKA<br>
             <span>MODIFICADO</span>
         </h1>
 
-        <div class="author">
-            BY XERIFEDEV
-        </div>
+        <div class="author">BY XERIFEDEV</div>
 
         <p class="description">
-            Versão modificada do VODKA com otimizações experimentais
-            voltadas ao desempenho, processamento gráfico e estabilidade.
+            Versão modificada do VODKA 0.7.7 com otimizações
+            experimentais voltadas ao desempenho gráfico,
+            processamento de comandos e estabilidade.
         </p>
 
-        <a class="download"
-           href="vodka%20modificado.zip"
-           download="VODKA_V11_By_XerifeDev.zip">
-
-            ↓ BAIXAR VODKA MODIFICADO
-
+        <a class="btn" href="#tutorial">
+            INICIAR DOWNLOAD E INSTALAÇÃO ↓
         </a>
-
-        <div class="file-info">
-            Windows 64 bits • Arquivo ZIP • Performance V11
-        </div>
 
     </header>
 
@@ -301,7 +407,7 @@ footer strong {
             <h3>Performance</h3>
             <p>
                 Otimizações voltadas à redução da sobrecarga
-                no processamento de comandos.
+                no processamento gráfico.
             </p>
         </div>
 
@@ -309,7 +415,7 @@ footer strong {
             <div class="icon">🚀</div>
             <h3>CPU e Threads</h3>
             <p>
-                Melhorias experimentais no processamento
+                Ajustes experimentais no processamento
                 e distribuição de tarefas.
             </p>
         </div>
@@ -318,84 +424,350 @@ footer strong {
             <div class="icon">🎮</div>
             <h3>Estabilidade</h3>
             <p>
-                Ajustes voltados ao desempenho gráfico
-                e à consistência dos quadros.
+                Melhorias voltadas à consistência dos quadros
+                e redução de gargalos.
             </p>
         </div>
 
     </section>
 
-    <section>
+    <section id="tutorial">
 
-        <h2 class="section-title">Como instalar</h2>
+        <h2 class="section-title">Tutorial de instalação</h2>
 
         <p class="subtitle">
-            Instalação simples e rápida.
+            Siga todos os passos na ordem indicada.
         </p>
 
-        <div class="step">
+        <!-- PASSO 01 -->
+
+        <article class="step">
+
             <div class="num">01</div>
-            <div>
-                <h3>Baixe o VODKA modificado</h3>
-                <p>
-                    Clique no botão de download e aguarde
-                    o arquivo ZIP terminar de baixar.
-                </p>
-            </div>
-        </div>
 
-        <div class="step">
+            <div>
+
+                <h3>Baixe o VODKA 0.7.7 original</h3>
+
+                <p>
+                    Primeiro, baixe o pacote base do VODKA 0.7.7.
+                    Após finalizar o download, extraia todos os
+                    arquivos em uma pasta de sua preferência.
+                </p>
+
+                <a class="btn"
+                   href="vodka-0.7.7.zip"
+                   download>
+                    ↓ BAIXAR VODKA 0.7.7
+                </a>
+
+                <div class="file-info">
+                    Pacote base • Windows 64 bits • ZIP
+                </div>
+
+                <div class="warning">
+                    É necessário utilizar a versão 0.7.7
+                    para evitar incompatibilidades com os arquivos
+                    modificados.
+                </div>
+
+            </div>
+
+        </article>
+
+        <!-- PASSO 02 -->
+
+        <article class="step">
+
             <div class="num">02</div>
-            <div>
-                <h3>Extraia na pasta do VODKA</h3>
-                <p>
-                    Extraia todos os arquivos do ZIP diretamente
-                    na pasta do seu VODKA original.
-                    Faça um backup antes de substituir os arquivos.
-                </p>
-            </div>
-        </div>
 
-        <div class="step">
+            <div>
+
+                <h3>Baixe o VODKA modificado V11</h3>
+
+                <p>
+                    Agora baixe o pacote de otimizações
+                    desenvolvido por XerifeDev.
+                </p>
+
+                <a class="btn"
+                   href="vodka%20modificado.zip"
+                   download>
+                    ↓ BAIXAR VODKA MODIFICADO V11
+                </a>
+
+                <div class="file-info">
+                    Performance V11 • By XerifeDev • ZIP
+                </div>
+
+            </div>
+
+        </article>
+
+        <!-- PASSO 03 -->
+
+        <article class="step">
+
             <div class="num">03</div>
-            <div>
-                <h3>Abra o launcher</h3>
-                <p>
-                    Execute o vodka-launcher.exe atualizado.
-                </p>
-            </div>
-        </div>
 
-        <div class="step">
-            <div class="num">04</div>
             <div>
-                <h3>Prepare e jogue!</h3>
+
+                <h3>Instale os arquivos modificados</h3>
+
                 <p>
-                    Selecione a pasta do jogo, clique em Preparar,
-                    aguarde a conclusão e clique em Jogar.
+                    Feche o VODKA e faça um backup da pasta original.
                 </p>
+
+                <p>
+                    Extraia todo o conteúdo do arquivo
+                    <b>vodka modificado.zip</b> diretamente
+                    dentro da pasta do VODKA 0.7.7.
+                </p>
+
+                <p>
+                    Quando o Windows perguntar, selecione
+                    <span class="highlight">
+                        Substituir os arquivos no destino.
+                    </span>
+                </p>
+
+                <div class="warning">
+                    Não misture arquivos de versões diferentes.
+                    Mantenha a estrutura original das pastas.
+                </div>
+
             </div>
-        </div>
+
+        </article>
+
+        <!-- PASSO 04 -->
+
+        <article class="step">
+
+            <div class="num">04</div>
+
+            <div>
+
+                <h3>Abra o launcher atualizado</h3>
+
+                <p>
+                    Execute o arquivo <b>vodka-launcher.exe</b>
+                    dentro da pasta do VODKA.
+                </p>
+
+                <p>
+                    A identificação <span class="highlight">
+                    By XerifeDev</span> deverá aparecer
+                    na interface modificada.
+                </p>
+
+            </div>
+
+        </article>
+
+        <!-- PASSO 05 -->
+
+        <article class="step">
+
+            <div class="num">05</div>
+
+            <div>
+
+                <h3>Configure as otimizações</h3>
+
+                <p>
+                    Abra as configurações do launcher e utilize
+                    as imagens abaixo como referência para
+                    testar as opções de desempenho.
+                </p>
+
+                <div class="images">
+
+                    <div class="image-card">
+
+                        <h4>Configuração de desempenho 01</h4>
+
+                        <img src="otimizacao1.png"
+                             alt="Configuração de desempenho 01"
+                             onclick="openImage(this.src)"
+                             loading="lazy">
+
+                        <small>Clique para ampliar</small>
+
+                    </div>
+
+                    <div class="image-card">
+
+                        <h4>Configuração de desempenho 02</h4>
+
+                        <img src="otimizacao2.png"
+                             alt="Configuração de desempenho 02"
+                             onclick="openImage(this.src)"
+                             loading="lazy">
+
+                        <small>Clique para ampliar</small>
+
+                    </div>
+
+                </div>
+
+                <div class="warning">
+                    As configurações experimentais podem apresentar
+                    resultados diferentes dependendo do processador,
+                    placa de vídeo e memória RAM.
+                    Caso apresente instabilidade, retorne ao padrão.
+                </div>
+
+            </div>
+
+        </article>
+
+        <!-- PASSO 06 -->
+
+        <article class="step">
+
+            <div class="num">06</div>
+
+            <div>
+
+                <h3>Prepare o jogo</h3>
+
+                <p>
+                    Vá até a aba Jogar (Play) e selecione
+                    a pasta do seu jogo compatível.
+                </p>
+
+                <p>
+                    Clique em <b>Preparar (Prepare)</b>
+                    e aguarde o processo terminar.
+                </p>
+
+            </div>
+
+        </article>
+
+        <!-- PASSO 07 -->
+
+        <article class="step">
+
+            <div class="num">07</div>
+
+            <div>
+
+                <h3>Pronto! Agora é só jogar</h3>
+
+                <p>
+                    Após finalizar a preparação sem erros,
+                    clique em <b>Jogar (Play)</b>.
+                </p>
+
+                <p class="highlight">
+                    Instalação concluída!
+                </p>
+
+            </div>
+
+        </article>
+
+    </section>
+
+    <section>
+
+        <h2 class="section-title">Checklist final</h2>
+
+        <ul class="checklist">
+
+            <li>VODKA 0.7.7 extraído corretamente.</li>
+
+            <li>Backup dos arquivos originais realizado.</li>
+
+            <li>Arquivos modificados instalados.</li>
+
+            <li>Launcher atualizado aberto.</li>
+
+            <li>Configurações de desempenho verificadas.</li>
+
+            <li>Preparação concluída sem erros.</li>
+
+        </ul>
 
     </section>
 
     <div class="notice">
-        <strong>IMPORTANTE:</strong>
-        Utilize uma versão original compatível do VODKA.
-        As otimizações são experimentais e os resultados podem variar
-        conforme o hardware e as configurações do computador.
-        Mantenha seu antivírus ativado.
+
+        <strong>AVISO IMPORTANTE</strong>
+
+        <br><br>
+
+        Esta é uma modificação experimental e não oficial
+        do VODKA. Os ganhos de desempenho não são garantidos
+        e podem variar conforme o hardware.
+
+        Utilize somente arquivos de jogos legítimos e compatíveis.
+        Verifique a integridade dos downloads e mantenha
+        seu antivírus ativado.
+
     </div>
 
     <footer>
-        VODKA MODIFICADO • PERFORMANCE V11
+
+        <strong>VODKA PERFORMANCE V11</strong>
+
         <br>
-        Modificações por <strong>XerifeDev</strong>
+
+        Modificações por XerifeDev
+
         <br>
-        Projeto não oficial. Créditos aos desenvolvedores originais.
+
+        Créditos aos desenvolvedores originais do VODKA.
+
+        <br>
+
+        Projeto não oficial • 2026
+
     </footer>
 
 </div>
+
+<!-- AMPLIAÇÃO DAS IMAGENS -->
+
+<div class="modal" id="imageModal" onclick="closeImage()">
+
+    <span class="close">&times;</span>
+
+    <img id="modalImage" alt="Configuração ampliada">
+
+</div>
+
+<script>
+
+function openImage(src) {
+
+    document.getElementById("modalImage").src = src;
+
+    document.getElementById("imageModal")
+        .classList.add("active");
+
+    document.body.style.overflow = "hidden";
+}
+
+function closeImage() {
+
+    document.getElementById("imageModal")
+        .classList.remove("active");
+
+    document.body.style.overflow = "";
+}
+
+document.addEventListener("keydown", function(event) {
+
+    if (event.key === "Escape") {
+        closeImage();
+    }
+
+});
+
+</script>
 
 </body>
 </html>
